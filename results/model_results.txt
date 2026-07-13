@@ -1,0 +1,15 @@
+Model: Random Forest
+
+Validation:
+80/20 RMSE: 0.005826
+Walk-forward RMSE: 0.004339
+
+Features:
+log_returns
+vol_5
+vol_20
+vol_60
+momentum_5
+vol_chg_5
+vol_chg_20
+ret_lag1
