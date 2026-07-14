@@ -40,23 +40,9 @@ def walk_forward_validation(data, features, target):
 
     avg_importance = np.mean(feature_importances, axis=0)
 
-    ''''
-    import matplotlib.pyplot as plt
-
-    plt.figure(figsize=(10,5))
-
-    plt.bar(features, avg_importance)
-
-    plt.xticks(rotation=45)
-    plt.title("Random Forest Feature Importance")
-    plt.ylabel("Importance")
-
-    plt.tight_layout()
-    plt.show()
-    ''''
 
     rmse = np.sqrt(mean_squared_error(actuals, predictions))
 
     print("Walk-forward RMSE:", rmse)
 
-    return actuals, predictions
+    return actuals, predictions, avg_importance
