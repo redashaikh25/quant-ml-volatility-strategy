@@ -1,46 +1,13 @@
 Machine Learning Volatility Forecasting Results
-================================================
+==============================================
 
-Dataset:
-- Asset: SPY
-- Source: Yahoo Finance (yfinance)
-- Start Date: 2020-01-01
-- Target: Future 20-day realized volatility
+Forecast Performance
+--------------------
+Walk-forward RMSE: 0.004570
+MAE: 0.002707
+R²: 0.139152
 
-Validation:
-- Walk-forward validation
-- Initial training window: 60%
-- Prediction window: 20 trading days
-
-Model Performance:
-------------------
-
-Walk-forward Random Forest RMSE:
-0.004357
-
-Random Forest RMSE:
-0.005327
-
-XGBoost RMSE:
-0.005458
-
-
-Feature Importance (Random Forest):
------------------------------------
-
-1. vol_60          0.3837
-2. ret_std_20      0.1093
-3. vol_20          0.1047
-4. vol_20_lag1     0.0779
-5. momentum_20     0.0521
-6. ret_mean_20     0.0508
-7. ma_ratio        0.0425
-8. rsi_14          0.0394
-9. range           0.0268
-10. vol_5_lag1     0.0217
-
-Key Findings:
--------------
-- Long-term realized volatility (vol_60) was the strongest predictor.
-- Lagged volatility features provided significant predictive value.
-- Walk-forward validation outperformed static train/test evaluation.
+Model Comparison
+----------------
+Random Forest RMSE: 0.003809
+XGBoost RMSE: 0.004121
